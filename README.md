@@ -1,6 +1,8 @@
-# lablab_chatbot_hc
+# Sela Health Bot
 
 A small medical Q&A chatbot. Your sentence goes in as a bag of words, a three-layer PyTorch network picks the intent, and the bot answers from that intent's reply list. It runs in the terminal or in a Streamlit page.
+
+Repository: https://github.com/elsayedelmandoh/sela-health-bot
 
 Built for the Innovating AI Solutions hackathon run by lablab MENA in August 2023 — see [Hackathon](#hackathon) below.
 
