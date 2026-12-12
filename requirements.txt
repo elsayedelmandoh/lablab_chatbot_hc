@@ -1,0 +1,4 @@
+torch==2.14.1
+nltk==3.10.4
+numpy==2.2.6
+streamlit==1.65.0
