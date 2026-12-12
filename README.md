@@ -6,6 +6,12 @@ Repository: https://github.com/elsayedelmandoh/sela-health-bot
 
 Built for the Innovating AI Solutions hackathon run by lablab MENA in August 2023 — see [Hackathon](#hackathon) below.
 
+## Figure
+
+![The bot end to end: sentence, bag of words, three-layer classifier, intent, reply, with the 0.75 confidence gate.](docs/figures/fig-sela.png)
+
+The bot end to end: sentence, bag of words, three-layer classifier, intent, reply, with the 0.75 confidence gate.
+
 ## What it does
 
 `intents.json` holds 19 tags: three conversational ones (`greeting`, `goodbye`, `thanks`) and 16 medical ones (`medical_info_1` … `medical_info_16`), each with the patterns that trigger it and the replies it can give. The bot classifies the sentence into one of those tags and returns a reply from that tag's list. If the top score is below 0.75 it answers "I do not understand…" instead of guessing.
