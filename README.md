@@ -1,5 +1,8 @@
 # Medical intent chatbot
 
+Live demo: https://huggingface.co/spaces/elsayedelmandoh/medical-intent-chatbot — a placeholder page for now; nothing runs there yet.
+
+
 A small medical Q&A chatbot. Your sentence goes in as a bag of words, a three-layer PyTorch network picks the intent, and the bot answers from that intent's reply list. It runs in the terminal or in a Streamlit page.
 
 Repository: https://github.com/elsayedelmandoh/medical-intent-chatbot
