@@ -12,6 +12,12 @@ Built for the Innovating AI Solutions hackathon run by lablab MENA in August 202
 
 The bot end to end: sentence, bag of words, three-layer classifier, intent, reply, with the 0.75 confidence gate.
 
+## A real run
+
+[![The bot answering in the Streamlit page](docs/media/demo-poster.png)](docs/media/demo-20s.mp4)
+
+[Watch the 27-second recording](docs/media/demo-20s.mp4). Screen capture of the Streamlit page with the committed weights, no narration and no editing: five questions taken from the patterns in `intents.json`, each answered from the intent the classifier picked. The poster frame above is the fourth question and its answer, "Where do I find treatment?" to "You can find treatment by doctors or pharmacies".
+
 ## What it does
 
 `intents.json` holds 19 tags: three conversational ones (`greeting`, `goodbye`, `thanks`) and 16 medical ones (`medical_info_1` … `medical_info_16`), each with the patterns that trigger it and the replies it can give. The bot classifies the sentence into one of those tags and returns a reply from that tag's list. If the top score is below 0.75 it answers "I do not understand…" instead of guessing.
